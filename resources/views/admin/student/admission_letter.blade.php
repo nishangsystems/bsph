@@ -307,7 +307,7 @@
                     <strong>{{ $start_of_lectures }}</strong> at
                     <strong>7:00am prompt</strong>. This will begin with a
                     <strong>compulsory</strong> orientation, which is
-                    crucial to your stay at BSPH.
+                    crucial to your stay at SPH.
                 </p>
 
                 <p>
