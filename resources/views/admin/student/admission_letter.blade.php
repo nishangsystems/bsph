@@ -101,8 +101,8 @@
         }
 
         .admission-body {
-            font-size: 11.5pt;
-            line-height: 1.4;
+            font-size: 11pt;
+            line-height: 1.3;
             text-align: justify;
         }
 
@@ -318,7 +318,7 @@
                         </li>
 
                         <div id="footer" style="position: absolute; bottom: 0; top: auto; right: 0; font-size: large; font-weight: 900; font-style: italic;">
-                            <img src="{{ $footerLogosPath }}" alt="Institutional logos" style="width: 100%; height: auto; max-height: 9rem;">
+                            <img src="{{ $footerLogosPath }}" alt="Institutional logos" style="width: 100%; height: auto; max-height: 8rem;">
                         </div>
 
                         <li class="x-pstart">
