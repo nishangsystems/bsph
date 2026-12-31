@@ -78,6 +78,7 @@ class AppService{
             // dd($data);
             // return view('admin.student.admission_letter', $data);
             $pdf = Pdf::loadView('admin.student.admission_letter', $data);
+            $pdf->render();
             return $pdf->download($appl->matric.'_ADMISSION_LETTER.pdf');            
         }
     }

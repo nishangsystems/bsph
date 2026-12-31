@@ -22,8 +22,8 @@
             position: relative;
             width: 100%;
             font-family: "Times New Roman", serif;
-            font-size: 12pt;
-            line-height: 1.55;
+            font-size: small;
+            line-height: 0.5;
             color: #111;
             background: #fff;
         }
@@ -52,24 +52,13 @@
             z-index: 1;
         }
 
-        .admission-top-border {
-            border-top: 3px double #8889a7;
-            margin-bottom: 25px;
-        }
-
-        .service-note {
-            color: #8589a7;
-            font-style: italic;
-            font-size: 11pt;
-            margin-bottom: 15px;
-        }
-
         .admission-title {
             text-align: center;
-            font-size: 22pt;
+            font-size: 20pt;
             font-weight: normal;
             line-height: 1.3;
-            margin: 15px 0 5px;
+            margin: 0px 0 5px;
+            font-family: 'Times New Roman', Times, serif
         }
 
         .admission-date {
@@ -84,9 +73,10 @@
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 12px 10px;
-            font-family: Arial, sans-serif;
-            font-size: 11pt;
-            font-weight: bold;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 10pt;
+            font-weight: 600;
+            line-height: 1
         }
 
         .admission-details .right {
@@ -107,12 +97,12 @@
         .admission-separator {
             border: 0;
             border-top: 5px solid #888;
-            margin: 10px 0 25px;
+            margin: 8px 0 15px;
         }
 
         .admission-body {
-            font-size: 12pt;
-            line-height: 1.65;
+            font-size: 11.5pt;
+            line-height: 1.4;
             text-align: justify;
         }
 
@@ -135,7 +125,7 @@
         .registrar-block {
             display: flex;
             align-items: flex-start;
-            margin-top: 18px;
+            margin-top: 10px;
             break-inside: avoid;
             page-break-inside: avoid;
         }
@@ -158,7 +148,7 @@
             position: relative;
             width: 100%;
             max-width: 100%;
-            padding-bottom: 20mm;
+            padding-bottom: 5mm;
             word-wrap: break-word;
         }
 
@@ -186,7 +176,7 @@
             .admission-document {
                 /* max-width: 182mm; */
                 margin: 0 auto;
-                padding-bottom: 4mm;
+                padding-bottom: 1mm;
             }
 
         }
@@ -248,13 +238,6 @@
             </div>
 
             <div class="admission-content">
-
-                <div class="admission-top-border"></div>
-
-                <div class="service-note">
-                    Service Note No.:
-                    {{ $auth_no ?: '...........................................................' }}
-                </div>
 
                 <h1 class="admission-title">
                     PROVISIONAL ADMISSION LETTER
@@ -334,11 +317,11 @@
                             Payment of your fees as set out in the attached <b>Fee Structure (page 2)</b>, which must be strictly respected.
                         </li>
 
-                        <div style="position: absolute; bottom: 0; top: auto; right: 0; font-size: large; font-weight: 900; font-style: italic;">
-                            <img src="{{ $footerLogosPath }}" alt="Institutional logos" style="width: 100%; height: auto; max-height: 11rem;">
+                        <div id="footer" style="position: absolute; bottom: 0; top: auto; right: 0; font-size: large; font-weight: 900; font-style: italic;">
+                            <img src="{{ $footerLogosPath }}" alt="Institutional logos" style="width: 100%; height: auto; max-height: 9rem;">
                         </div>
 
-                        <li class="pstart">
+                        <li class="x-pstart">
                             Submission of all original copies of your
                             academic certificates, transcripts/slips and
                             other relevant documents to the Registrar's
@@ -397,9 +380,6 @@
 
             </div>
         </div>
-        <div style="position: absolute; bottom: 0; top: auto; right: 0; font-size: large; font-weight: 900; font-style: italic;">
-            <img src="{{ $footerLogosPath }}" alt="Institutional logos" style="width: 100%; height: auto; max-height: 11rem;">
-        </div>
 
         {{-- SECOND PAGE: EXISTING DYNAMIC CONTENT --}}
         <div id="page2" class="pstart">
@@ -407,7 +387,7 @@
         </div>
 
         <div style="position: absolute; bottom: 0; top: auto; right: 0; font-size: large; font-weight: 900; font-style: italic;">
-            <img src="{{ $footerLogosPath }}" alt="Institutional logos" style="width: 100%; height: auto; max-height: 11rem;">
+            <img src="{{ $footerLogosPath }}" alt="Institutional logos" style="width: 100%; height: auto; max-height: 9rem;">
         </div>
 
     </div>
